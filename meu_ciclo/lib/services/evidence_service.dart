@@ -55,6 +55,7 @@ class EvidenceService {
     return _store(bytes, 'audio', title, originalPath: path);
   }
 
+  // Guarda o conteúdo cifrado e seus metadados; o original temporário é removido após a cifra.
   Future<Evidence> _store(Uint8List bytes, String type, String title, {String? originalPath}) async {
     final pos = await SosService.currentPosition();
     final dest = p.join(await _vault(), '${const Uuid().v4()}.enc');

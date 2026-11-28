@@ -61,6 +61,7 @@ class AppNavBar extends StatelessWidget {
   Widget _tile(int i, bool selected) {
     final it = items[i];
     final fg = selected ? activeForeground : inactiveForeground;
+    // Expõe o estado da aba aos leitores de tela além do feedback visual.
     return Semantics(
       button: true,
       selected: selected,

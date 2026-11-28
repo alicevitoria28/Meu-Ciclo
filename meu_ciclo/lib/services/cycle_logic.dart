@@ -38,6 +38,7 @@ class CycleInfo {
     await p.setInt(Keys.periodLen, periodLen);
   }
 
+  // Remove a hora para a contagem do ciclo usar dias de calendário completos.
   static DateTime _d(DateTime x) => DateTime(x.year, x.month, x.day);
 
   /// Dia do ciclo (1 = primeiro dia da menstruação).

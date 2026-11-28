@@ -19,6 +19,7 @@ class SecretShell extends StatefulWidget {
 class _SecretShellState extends State<SecretShell> {
   int _tab = 0;
 
+  // Fecha as telas da área protegida e retorna à tela principal do aplicativo.
   void quickExit() => Navigator.of(context).popUntil((r) => r.isFirst);
 
   @override

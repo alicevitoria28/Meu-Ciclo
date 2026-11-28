@@ -10,6 +10,7 @@ import 'features/onboarding/auth_screen.dart';
 import 'features/onboarding/setup_screen.dart';
 import 'services/auth_service.dart';
 
+// Prepara localização, orientação da tela e autenticação antes de abrir a primeira página.
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await initializeDateFormatting('pt_BR');

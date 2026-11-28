@@ -94,6 +94,7 @@ class _CycleShellState extends State<CycleShell> {
         child: Responsive(
           child: info == null
               ? const SizedBox()
+              // Mantém cada aba montada ao alternar, preservando a seleção e a rolagem.
               : IndexedStack(index: _tab, children: [
                   TodayTab(info: info, onChanged: _load),
                   CalendarTab(info: info),

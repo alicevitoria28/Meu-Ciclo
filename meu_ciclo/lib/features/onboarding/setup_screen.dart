@@ -30,6 +30,7 @@ class _SetupScreenState extends State<SetupScreen> {
     }
   }
 
+  // Salva as durações informadas antes de marcar a configuração como concluída.
   Future<void> _finish() async {
     await CycleInfo.save(_last, _cycle.round(), _period.round());
     await context.read<AuthService>().markInstructionsSeen();

@@ -27,6 +27,7 @@ class _AuthScreenState extends State<AuthScreen> {
   Future<void> _submit() async {
     if (!_form.currentState!.validate()) return;
     final auth = context.read<AuthService>();
+    // O mesmo formulário atende ao cadastro inicial e aos acessos seguintes.
     if (_register) {
       await auth.register(_name.text.trim(), _email.text, _pass.text);
     } else {

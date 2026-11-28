@@ -10,6 +10,7 @@ class AppDatabase {
   static final instance = AppDatabase._();
   Database? _db;
 
+  // Reutiliza a conexão já aberta; a primeira chamada cria e configura o banco.
   Future<Database> get db async => _db ??= await _open();
 
   Future<Database> _open() async {

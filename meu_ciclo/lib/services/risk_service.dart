@@ -46,6 +46,7 @@ class RiskService {
 
   /// [answers] tem o mesmo tamanho de [riskQuestions] (0, 1 ou 2).
   /// [recentOccurrences] = ocorrências registradas nos últimos 30 dias (aumenta o peso).
+  /// Calcula um indicador educativo a partir das respostas e registros recentes; não é diagnóstico.
   static RiskResult analyze(List<int> answers, {List<Occurrence> recentOccurrences = const []}) {
     final got = <String, double>{};
     final max = <String, double>{};

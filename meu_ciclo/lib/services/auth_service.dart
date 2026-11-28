@@ -29,6 +29,7 @@ class AuthService extends ChangeNotifier {
     notifyListeners();
   }
 
+  // Normaliza o e-mail para que diferenças de maiúsculas ou espaços não impeçam o acesso.
   Future<bool> login(String email, String password) async {
     final salt = _prefs.getString(Keys.userSalt);
     final ok = salt != null &&
