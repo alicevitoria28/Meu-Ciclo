@@ -60,7 +60,7 @@ Para compilar para iOS, é necessário usar macOS com Xcode instalado.
 - Não use esta versão para armazenar relatos, evidências ou informações pessoais sensíveis.
 - O aplicativo é um projeto de apoio e não substitui atendimento médico, psicológico ou serviços de emergência.
 
-Veja [docs/seguranca-e-dados.md](docs/seguranca-e-dados.md) para conhecer as decisões e propostas de segurança para as próximas etapas.
+Veja o [resumo do projeto](docs/resumo-do-projeto.md) para uma visão geral das áreas do aplicativo e das próximas etapas.
 
 ## 👩‍💻 Desenvolvido por
 
